@@ -1,0 +1,24 @@
+C:\Users\Vladimir Gajic\Desktop\Ne ljuti se covece\Neljuti se covece\Neljuti se covece\bin\Debug\Neljuti se covece.exe.config
+C:\Users\Vladimir Gajic\Desktop\Ne ljuti se covece\Neljuti se covece\Neljuti se covece\bin\Debug\Neljuti se covece.exe
+C:\Users\Vladimir Gajic\Desktop\Ne ljuti se covece\Neljuti se covece\Neljuti se covece\bin\Debug\Neljuti se covece.pdb
+C:\Users\Vladimir Gajic\Desktop\Ne ljuti se covece\Neljuti se covece\Neljuti se covece\obj\Debug\Neljuti se covece.csproj.AssemblyReference.cache
+C:\Users\Vladimir Gajic\Desktop\Ne ljuti se covece\Neljuti se covece\Neljuti se covece\obj\Debug\Neljuti se covece.csproj.CoreCompileInputs.cache
+C:\Users\Vladimir Gajic\Desktop\Ne ljuti se covece\Neljuti se covece\Neljuti se covece\obj\Debug\Neljuti se covece.exe
+C:\Users\Vladimir Gajic\Desktop\Ne ljuti se covece\Neljuti se covece\Neljuti se covece\obj\Debug\Neljuti se covece.pdb
+C:\Users\Vladimir Gajic\Desktop\Ne ljuti se covece\Neljuti se covece\Neljuti se covece\obj\Debug\Neljuti se covece.exe.config
+C:\Users\stoja\OneDrive\Desktop\Ne ljuti se covece\Neljuti se covece\Neljuti se covece\bin\Debug\Neljuti se covece.exe.config
+C:\Users\stoja\OneDrive\Desktop\Ne ljuti se covece\Neljuti se covece\Neljuti se covece\bin\Debug\Neljuti se covece.exe
+C:\Users\stoja\OneDrive\Desktop\Ne ljuti se covece\Neljuti se covece\Neljuti se covece\bin\Debug\Neljuti se covece.pdb
+C:\Users\stoja\OneDrive\Desktop\Ne ljuti se covece\Neljuti se covece\Neljuti se covece\obj\Debug\Neljuti se covece.csproj.AssemblyReference.cache
+C:\Users\stoja\OneDrive\Desktop\Ne ljuti se covece\Neljuti se covece\Neljuti se covece\obj\Debug\Neljuti se covece.exe.config
+C:\Users\stoja\OneDrive\Desktop\Ne ljuti se covece\Neljuti se covece\Neljuti se covece\obj\Debug\Neljuti se covece.csproj.CoreCompileInputs.cache
+C:\Users\stoja\OneDrive\Desktop\Ne ljuti se covece\Neljuti se covece\Neljuti se covece\obj\Debug\Neljuti se covece.exe
+C:\Users\stoja\OneDrive\Desktop\Ne ljuti se covece\Neljuti se covece\Neljuti se covece\obj\Debug\Neljuti se covece.pdb
+C:\Users\Vladimir Gajic\Desktop\Neljuti se covece\Neljuti se covece\bin\Debug\Neljuti se covece.exe.config
+C:\Users\Vladimir Gajic\Desktop\Neljuti se covece\Neljuti se covece\bin\Debug\Neljuti se covece.exe
+C:\Users\Vladimir Gajic\Desktop\Neljuti se covece\Neljuti se covece\bin\Debug\Neljuti se covece.pdb
+C:\Users\Vladimir Gajic\Desktop\Neljuti se covece\Neljuti se covece\obj\Debug\Neljuti se covece.csproj.AssemblyReference.cache
+C:\Users\Vladimir Gajic\Desktop\Neljuti se covece\Neljuti se covece\obj\Debug\Neljuti se covece.exe.config
+C:\Users\Vladimir Gajic\Desktop\Neljuti se covece\Neljuti se covece\obj\Debug\Neljuti se covece.csproj.CoreCompileInputs.cache
+C:\Users\Vladimir Gajic\Desktop\Neljuti se covece\Neljuti se covece\obj\Debug\Neljuti se covece.exe
+C:\Users\Vladimir Gajic\Desktop\Neljuti se covece\Neljuti se covece\obj\Debug\Neljuti se covece.pdb
